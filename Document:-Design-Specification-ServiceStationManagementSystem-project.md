@@ -17,7 +17,7 @@ Service station (package com. expositds. servicestationmanagementsystem. model. 
 Service station use relations one-to-many with service station comment and mark entity and one-to-many with department entity. 
 Service station may generate reports about income and expenses. Report compiled on same date and include financial characteristics of each department or all service station.
 Every service station have same comments, which may see other clients, mechanics, director. Service station have unequal name and logotype for differ from other service stations.
-Basic characteristics (model variable):serviceStationName, serviceStationLogotype, departments,serviceStationCommentsMarks.
+Basic characteristics (model variable):serviceStationName, serviceStationLogotype, departments, serviceStationCommentsMarks.
 
 Department (package com. expositds. servicestationmanagementsystem. model. Department) entity contain base characteristics and behavior of department. Department have same client orders, and use same stead (which have square, cost for day rent). Department is part of service station and performs the same work as other in service station. Department have set of order which perform employee. 
 Department have relations one-to-many with his orders, many-to-one with stead, many-to-one with service station. Employees work under the control of the department. Employee may work in couple of departments and even in other service station at the same time.
@@ -26,7 +26,7 @@ Basic characteristics (model variable):departmentName, stead, departmentOrders.
 Department order (package com. expositds. servicestationmanagementsystem. model.DepartmentOrder) entity describe base characteristics and behavior of order in department. Department get order from clients. Client described in special document (order description) same requirements to work. Employee (mechanic) designate start and end data of work also invoice (order cost).If mechanic need to replacement details he invoice (and correct) and write report about this (order description).If work not finished (status order) after end data, client may cancel order and conclude in other service station (department) or do nothing.
 Client may have many orders in department. Every client order may have many details which need to repair or replacement. Each order execute only one employee.
 Department order have relations one-to-many with entity details, many-to-one with client, many-to-one with employee, many-to-one department.
-Basic characteristics (model variable): orderDescription, orderCost, startOrder, endOrder, orderStatus, client,-department, employee, details.
+Basic characteristics (model variable): orderDescription, orderCost, startOrder, endOrder, orderStatus, client, department, employee, details.
 
 Stead (package com. expositds. servicestationmanagementsystem. model. Stead) entity describe base characteristics and behavior of stead. Every department locate (part of service station) on the stead. Stead (area) belong same owner. Owner get income from the lease and department get expenses at the same time. One stead may have many departments. One unit (stead area) of rented space have cost on (area cost) in day. 
 Stead have relations one-to-many with department.
@@ -34,7 +34,7 @@ Basic characteristics (model variable): steadArea,steadCost, departments.
 
 Detail (package com. expositds. servicestationmanagementsystem. model.Detail) entity describe base characteristics and behavior of detail. Most of order (department order) include replacement details. Order may include replacement many details. Every detail have status (detail status).This status indicates the presence or absence of detail (exist or not exist). Detail also have other attributes: name, manufacturer, cost (which include in order cost if detail use in order), warranty (day).
 Detail have relations many-to-one with department order.
-Basic characteristics (model variable):detailName, detailManufacturer, detalStatus, detalCost, detailWarrantyDay, departmentOrder.
+Basic characteristics (model variable):detailName,detailManufacturer,detalStatus,detalCost, detailWarrantyDay, departmentOrder.
 
 Employee (package com. expositds. servicestationmanagementsystem. model. Employee) entity describe base characteristics and behavior of employee. Employee execute orders (mechanic) or govern service station (director). Role (function) in service station indicated as position. Employee have unique login and password. Employee get same salary (wage) per working day. Employee (mechanic) may work in couple of departments and even in other service station at the same time.
 Mechanic have right to change start and end data order, correct cost and purchase new detail. Mechanic change order status which signal of the end of work. Also mechanic may watch client comments and marks. Director have right to generate report about financial result and create (or delete) new department.
@@ -59,7 +59,7 @@ In project use MySQL data base (see more on https://www.mysql.com). For work wit
 ER diagram (entity-relationship model).
 For design entity relationship use MySQL Workbranch 6.0. (see more on https://www.mysql.com/products/workbench). 
 
-ER diagram for project ServiceStationManagementSystem shown separately in ServiceStationManagementSystemDB file.
+ER diagram for project ServiceStationManagementSystem shown separately in ServiceStationManagementSystemDB file (see more on https://drive.google.com/open?id=0B8X-ux0vhiwMfmFfc2lKcEYwODdLdkxVVmNaMnZJNFktRVJnWVY0c3l0WXV0aTNSSXVzUDg).
 ***
 
 ## 4 Security Concepts / Roles (Khomyakov Artyom).
@@ -82,7 +82,7 @@ gathering information on the work stations and its departments and generation of
 
 ## 5. System Architecture / Design Concepts
 
-### 5.1 Modules / Subsystems (Functionality, Decomposition, General Structure).(Author Zaerko Denis).
+### 5.1 Modules / Subsystems ,Functionality, Decomposition, General Structure (Author Zaerko Denis).
 
 Web application “Service Station Management System” have mvc architecture (Model-View-Controller). MVC pattern need for simple modification and extension application every component without essential changes in the others. Application may divided into next layers and parts:
 
@@ -106,7 +106,7 @@ View (Presentation) Responsible for display information (visualization).In Servi
 
 ### UML Schema.
 UML schema for application Service Station Management System constructed using ArgoUML (download and see more http://argouml.tigris.org).
-See ServiceStationManagementSystemUMLDiagram
+See ServiceStationManagementSystemUMLDiagram (see more on https://drive.google.com/open?id=0B8X-ux0vhiwMfkFOdDJNWG16QWYzYlJuTkwtSnZQXzhJT1pZQkxtWlV4UG41T2g5VVBjS2c)
 
 ### Technologies.
 For successful communication and work with layers application use Spring Framework (see more https://spring.io). This framework use in all part of application. In application use springframework.orm, springframework.stereotype, springframework.dao and other part spring framework. For work with user roles use spring security framework.
