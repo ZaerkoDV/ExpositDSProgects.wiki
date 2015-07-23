@@ -113,7 +113,7 @@ See ServiceStationManagementSystemUMLDiagram (see more on https://drive.google.c
 ### Technologies.
 * For successful communication and work with layers application use Spring Framework (see more https://spring.io). This framework use in all part of application. In application use springframework.orm, springframework.stereotype, springframework.dao and other part spring framework. For work with user roles use spring security framework.
 Application use IoC container for configuration of application components and life cycle management Java-objects (DI pattern). Application configuration described in the file spring-hiberante-config.xml
-For effective organization and work with ORM application Service Station Management System use Hibernate framework (http://hibernate.org).
+* For effective organization and work with ORM application Service Station Management System use Hibernate framework (http://hibernate.org).
 * For work with logging application use Log4j (http://logging.apache.org/log4j/2.x). In application Service Station Management System exist, but not use JUL (http://docs.oracle.com/javase/7/docs/api/java/util/logging/package-summary.html) as a part of JDK.
 * For test Service Station Management System use, JUnit tests (see more http://junit.org). All classes, which have word “Test”, contain special methods for testing DAO and Service layer in application (classes).
 
