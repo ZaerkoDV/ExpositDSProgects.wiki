@@ -36,3 +36,5 @@ UML schema for application Service Station Management System constructed using A
 * Log4J 4.9
 * Checkstyle 2.15
 * Maven 2.9
+
+**(Author Zaerko Denis)**
