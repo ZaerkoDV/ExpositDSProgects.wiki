@@ -22,4 +22,4 @@ Project describes work of set service stations. Service station work base on coo
 
 * Service station comment and mark (package com. expositds. servicestationmanagementsystem. model. ServiceStationCommentMark) entity describe base characteristics and behavior of comment (and mark). All client, which have order (one or more) in service station (one of departments) may do comments and exhibit same mark of service station. Client may change comment view status. If client want to show comment only director, client will change view status on “director”. If client want to show comment director and mechanic, client change view status on “mechanic”. Else client want show comment director, mechanic and all other clients, client change status on “all”.Service station rating (mark) varies between 1-10. Service station comment and mark have next relations: many-to-one with client, many-to-one with service station. Basic characteristics (model variable): comment, viewStatus, mark, serviceStation, client.
 
-                                                                                    **(Author Zaerko Denis)**
+**(Author Zaerko Denis)**
