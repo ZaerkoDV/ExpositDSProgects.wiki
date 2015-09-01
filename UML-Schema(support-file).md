@@ -1,2 +1,3 @@
-[Uml schema for client](https://drive.google.com/open?id=0B8X-ux0vhiwMSFJheTYtVHh6WWc)
-[full uml schema](https://drive.google.com/open?id=0B8X-ux0vhiwMfkFOdDJNWG16QWYzYlJuTkwtSnZQXzhJT1pZQkxtWlV4UG41T2g5VVBjS2c)
+* [Uml schema for client](https://drive.google.com/open?id=0B8X-ux0vhiwMSFJheTYtVHh6WWc)
+
+* [full uml schema](https://drive.google.com/open?id=0B8X-ux0vhiwMfkFOdDJNWG16QWYzYlJuTkwtSnZQXzhJT1pZQkxtWlV4UG41T2g5VVBjS2c)
